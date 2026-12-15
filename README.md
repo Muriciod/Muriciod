@@ -1,10 +1,11 @@
-# <img src="assets/ribbon.svg" width="32" alt=""> Hey, I'm Mauri!
+# <img src="assets/ribbon.svg" width="32" alt=""> Hey, I'm Mauri :)
 
-I ask AI “what if?” and somehow end up building a whole game to find out.
+Somehow end up building a whole game.
+I consider myself extremely creative, and I’ll be sharing my ideas here.
 
 [![STAKRO — a game in development for Windows, built with Godot 4](assets/stakro.svg)](https://playstakro.com/)
 
-**[STAKRO](https://playstakro.com/)** is a retro open-world survival game I’m building in Godot 4 for Windows. Texas Hold’em pays the bills, so make every guaraní last as you explore the city.
+**[STAKRO](https://playstakro.com/)** is a retro open-world survival game I’m building in Godot 4 for Windows. Texas Hold’em pays the bills, so make every GS last as you explore the city.
 
 <p>
   <img src="assets/languages.svg" width="414" alt="Languages and technologies — TypeScript, JavaScript, Python, React">
